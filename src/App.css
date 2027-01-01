@@ -1,0 +1,282 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  background: #f0f5fc;
+  color: #172033;
+}
+
+.dashboard {
+  width: 100%;
+  max-width: 1450px;
+  min-height: 85vh;
+  margin: 15px auto;
+  padding: 30px;
+  background: #f0f6ff;
+  border: 1px solid #dce6f2;
+  border-radius: 14px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.header h1 {
+  font-size: 36px;
+  color: #111827;
+  margin: 0;
+  font-weight: 700;
+}
+
+
+.add-btn {
+  background: #0ba34a;
+  color: white;
+  border: none;
+  padding: 14px 22px;
+  border-radius: 9px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.search {
+  width: 100%;
+  padding: 16px 20px;
+  margin-bottom: 25px;
+  border: 1px solid #dce1e8;
+  border-radius: 1px;
+  background: white;
+  font-size: 19px;
+
+}
+.search:focus {
+  border-color: #0ba34a;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+th {
+  background: #eaf1fa;
+  color: #111827;
+  font-weight: bold;
+}
+
+th, td {
+  padding: 20px 18px;
+  text-align: left;
+  border-bottom: 1px solid #e1e5eb;
+  font-size: 17px;
+}
+
+td {
+  color: #172033;
+}
+
+tr:hover {
+  background: #f8faff;
+}
+
+.delete-btn {
+  background: #ffe5e8;
+  color: #e60023;
+  border: none;
+  padding: 10px 13px;
+  border-radius: 8px;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.delete-btn:hover {
+  background: #ffcbd1;
+}
+
+.modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 15px;
+  z-index: 10;
+}
+
+.form-box {
+  background: white;
+  width: 100%;
+  max-width: 430px;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 10px 35px rgba(0,0,0,0.2);
+}
+
+.form-box h2 {
+  font-size: 25px;
+  margin: 0 0 25px;
+  color: #172033;
+}
+
+.form-box label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.form-box input,
+.form-box select {
+  width: 100%;
+  padding: 13px;
+  margin-bottom: 20px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 16px;
+  background: white;
+}
+
+.form-box input:focus,
+.form-box select:focus {
+  outline: none;
+  border-color: #0ba34a;
+}
+
+.form-buttons {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 10px;
+}
+
+.form-buttons button {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.cancel-btn {
+  background: #e9edf3;
+  color: #172033;
+}
+
+.save-btn {
+  background: #0ba34a;
+  color: white;
+}
+
+.save-btn:hover {
+  background: #07833a;
+}
+
+@media (max-width: 700px) {
+
+  body {
+    padding: 8px;
+  }
+
+  .dashboard {
+    padding: 18px;
+    margin: 5px auto;
+  }
+
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .header h1 {
+    font-size: 25px;
+  }
+
+  table {
+    min-width: 650px;
+  }
+
+  .dashboard {
+    overflow-x: auto;
+  }
+
+  .form-box {
+    padding: 20px;
+  }
+}
+
+.delete-box {
+  background: white;
+  width: 100%;
+  max-width: 600px;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 10px 35px rgba(0,0,0,0.2);
+}
+
+.delete-box h2 {
+  font-size: 25px;
+  margin-top: 0;
+  margin-bottom: 35px;
+  color: #172033;
+}
+
+.delete-message {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 35px;
+}
+
+.warning-icon {
+  width: 65px;
+  height: 65px;
+  min-width: 65px;
+  background: #ffdf65;
+  color: #e99a00;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 40px;
+  font-weight: bold;
+}
+
+.delete-message p {
+  font-size: 18px;
+  color: #172033;
+}
+
+.delete-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+}
+
+.confirm-delete-btn {
+  background: #ef172b;
+  color: white;
+  border: none;
+  padding: 13px 24px;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.confirm-delete-btn:hover {
+  background: #c90019;
+}
